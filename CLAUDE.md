@@ -8,7 +8,9 @@ Jeu vidéo 3D sous Godot 4.8 (GDScript, rendu Compatibility). Un bateau en papie
 - `theme/niveau_theme.json` : couleurs, tailles, durées. Ne pas inventer d'autres valeurs.
 - `logo/`, `icones/`, `polices/`, `textures/`, `sons/`, `particules/` : à copier dans `jeu/` quand on en a besoin.
 - `blender/` : scripts qui construisent les pièces et les textures.
-- `documents/` : brand book, interfaces, dossier technique, catalogue d'assets (PDF).
+- `site/` : le site (https://niveau-jeu.pages.dev), HTML/CSS/JS sans construction. Publier : `npx wrangler pages deploy site --project-name niveau-jeu --branch main`. Vidéo : `jeu/essais/film.gd`.
+- Dépôt public : https://github.com/M7-kode/niveau ; les archives du jeu vont dans les « releases », avec les mêmes noms de fichiers (le site pointe vers la dernière).
+- `documents/` (hors du dépôt : coordonnées personnelles) : brand book, interfaces, dossier technique, catalogue d'assets (PDF).
 
 ## Commandes
 Godot 4.7.2 est dans `~/.local/opt/godot-4.7.2/` (pas dans le PATH ; `/usr/bin/godot3` est trop ancien).

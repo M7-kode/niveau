@@ -32,6 +32,7 @@ function couper() {
     if (r.bottom < 0 || r.top > innerHeight) continue;
     copie.style.setProperty("--coupe", Math.min(Math.max(y - r.top, 0), r.height) + "px");
   }
+  racine.style.setProperty("--part", Math.min(scrollY / (innerHeight * 0.9), 1));
   racine.style.setProperty("--fuite", scrollY * 0.6 + "px");
 }
 
