@@ -1,0 +1,30 @@
+config_version=5
+
+[application]
+
+config/name="NIVEAU"
+config/version="0.2.0"
+run/main_scene="res://jeu.tscn"
+config/features=PackedStringArray("4.6", "GL Compatibility")
+config/icon="res://logo/icone.png"
+boot_splash/show_image=false
+boot_splash/bg_color=Color(0.0431373, 0.372549, 0.341176, 1)
+
+[display]
+
+window/size/viewport_width=1600
+window/size/viewport_height=900
+window/size/mode=3
+window/stretch/mode="canvas_items"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.054902, 0.141176, 0.133333, 1)
+anti_aliasing/quality/msaa_3d=1
+textures/canvas_textures/default_texture_filter=1
+lights_and_shadows/directional_shadow/size=2048
+lights_and_shadows/directional_shadow/size.mobile=2048
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality=1
+lights_and_shadows/directional_shadow/soft_shadow_filter_quality.mobile=1

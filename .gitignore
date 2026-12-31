@@ -1,0 +1,13 @@
+# Godot
+.godot/
+# Exports : téléchargeables dans les « releases » GitHub
+livraison/linux/
+livraison/windows/
+livraison/*.zip
+livraison/*.tar.gz
+# Contiennent des coordonnées personnelles
+documents/
+# Divers
+__pycache__/
+*.blend1
+.wrangler/

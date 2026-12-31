@@ -1,0 +1,22 @@
+{
+  "nom": "La bibliothèque",
+  "modele": "res://modeles/bibliotheque.glb",
+  "musique": "chopin_nocturne_9_2",
+  "aide": "Les livres trempés remontent lentement. Monte vite, passe au-dessus.",
+  "detrempe": "Chaque livre touché mouille le papier. Passe au-dessus.",
+  "lampes": [{"pos": [5.90, 2.15, -1.90], "energie": 1.0, "portee": 3.2}],
+  "depart": {"x": 0.35, "eau": 1.75},
+  "arrivee_x": 9.95,
+  "obstacles": [
+    {"nom": "le fauteuil",     "x": [3.60, 5.50], "son": "choc_tissu", "z": [0.00, 1.05]},
+    {"nom": "le lustre",       "x": [5.65, 6.45], "son": "choc_metal", "z": [2.20, 4.40]},
+    {"nom": "le lustre",       "x": [5.92, 6.18], "son": "choc_metal", "z": [2.07, 2.20]},
+    {"nom": "la petite table", "x": [7.55, 8.45], "z": [0.00, 0.95]},
+    {"nom": "le globe",        "x": [7.66, 8.34], "z": [0.95, 1.72]},
+    {"nom": "le globe",        "x": [7.78, 8.26], "z": [1.72, 1.85]},
+    {"nom": "le mur",          "x": [9.60, 9.94], "son": "choc_mur", "z": [0.00, 1.10]},
+    {"nom": "le mur",          "x": [9.60, 9.94], "son": "choc_mur", "z": [2.90, 4.40]}
+  ],
+  "livres": [2.10, 3.40, 7.05, 9.00],
+  "solution": [[0.35, 1.75], [0.95, 2.50], [4.00, 1.32], [6.62, 1.90], [6.95, 2.05]]
+}

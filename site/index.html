@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIVEAU, un jeu où tu contrôles l’eau</title>
+<meta name="description" content="Un bateau en papier traverse seul une maison inondée. Toi, tu règles le niveau de l’eau. Jeu gratuit pour Windows et Linux.">
+<meta property="og:title" content="NIVEAU">
+<meta property="og:description" content="Tu ne diriges pas le bateau. Tu contrôles l’eau. Jeu gratuit pour Windows et Linux.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://niveau-jeu.pages.dev/">
+<meta property="og:image" content="https://niveau-jeu.pages.dev/images/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F49FB0">
+<link rel="icon" href="images/icone.svg" type="image/svg+xml">
+<link rel="preload" href="polices/Anybody-variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+<a class="saut" href="#telecharger">Aller au téléchargement</a>
+<div id="eau" aria-hidden="true"></div>
+<div id="ligne" aria-hidden="true"><img id="bateau" src="images/bateau.webp" width="320" height="320" alt=""></div>
+
+<main>
+<section class="piece titre" id="titre">
+  <div class="dedans">
+    <p class="phrase">Tu ne diriges pas le bateau.<br>Tu contrôles l’eau.</p>
+    <h1 class="logo"><svg viewBox="0 0 431.5 100" role="img" aria-label="NIVEAU"><path class="logo-sec" d="M47.47 98.40L74.00 98.40L74.00 0.00L51.00 0.00L51.00 52.32L25.76 0.00L23.00 0.00L0.00 0.00L0.00 98.40L23.00 98.40L23.00 47.68ZM106.00 0.00L83.00 0.00L83.00 98.40L106.00 98.40ZM167.70 0.00L152.00 70.00L136.30 0.00L111.00 0.00L139.12 98.40L164.88 98.40L193.00 0.00ZM200.00 19.00L200.00 40.50L200.00 59.50L200.00 81.00L200.00 98.40L256.00 98.40L256.00 81.00L223.00 81.00L223.00 59.50L256.00 59.50L256.00 40.50L223.00 40.50L223.00 19.00L256.00 19.00L256.00 0.00L223.00 0.00L200.00 0.00ZM315.42 0.00L290.58 0.00L262.46 98.40L287.66 98.40L292.86 75.20L313.14 75.20L318.34 98.40L343.54 98.40ZM308.72 55.50L297.28 55.50L303.00 30.00ZM424.00 80.00L424.00 0.00L401.00 0.00L401.00 72.22L393.00 81.00L383.00 81.00L375.00 72.22L375.00 0.00L352.00 0.00L352.00 80.00L370.40 98.40L405.60 98.40Z"/><path class="logo-mouille" d="M55.74 100.00L58.50 100.00L81.50 100.00L81.50 1.60L58.50 1.60L58.50 52.32L34.03 1.60L7.50 1.60L7.50 100.00L30.50 100.00L30.50 47.68ZM113.50 1.60L90.50 1.60L90.50 100.00L113.50 100.00ZM159.50 70.00L144.16 1.60L118.96 1.60L147.08 100.00L171.92 100.00L200.04 1.60L174.84 1.60ZM207.50 19.00L207.50 40.50L207.50 59.50L207.50 81.00L207.50 100.00L230.50 100.00L263.50 100.00L263.50 81.00L230.50 81.00L230.50 59.50L263.50 59.50L263.50 40.50L230.50 40.50L230.50 19.00L263.50 19.00L263.50 1.60L207.50 1.60ZM351.50 100.00L323.38 1.60L297.62 1.60L269.50 100.00L294.80 100.00L300.36 75.20L320.64 75.20L326.20 100.00ZM316.22 55.50L304.78 55.50L310.50 30.00ZM431.50 80.00L431.50 1.60L408.50 1.60L408.50 72.22L400.50 81.00L390.50 81.00L382.50 72.22L382.50 1.60L359.50 1.60L359.50 80.00L379.50 100.00L411.50 100.00Z"/></svg></h1>
+    <nav class="menu" aria-label="Menu">
+      <a href="#telecharger">Télécharger</a>
+      <a href="#partie">Voir une partie</a>
+      <a href="https://github.com/M7-kode/niveau">Le code</a>
+    </nav>
+    <p class="bas-de-page">Jeu gratuit pour Windows et Linux. En français.</p>
+  </div>
+</section>
+
+<section class="mur" id="partie">
+  <div class="dedans">
+    <h2>La maison est inondée. Le bateau avance tout seul.</h2>
+    <video src="images/partie.mp4" poster="images/partie.webp" width="1280" height="720" controls muted loop playsinline preload="metadata" aria-label="Le bateau en papier traverse la cuisine, la bibliothèque, la chambre puis le grenier pendant que l’eau monte et descend."></video>
+    <div class="legende">
+      <p>Filmé dans le jeu. Ici, un robot tient les commandes.</p>
+      <button type="button" id="son" aria-pressed="false" hidden>Mettre le son</button>
+    </div>
+  </div>
+</section>
+
+<section class="mur maison" id="maison">
+  <div class="dedans">
+    <h2>Quatre pièces, quatre façons de bouger l’eau.</h2>
+    <ul class="etages">
+      <li><img src="images/chambre.webp" width="1040" height="476" loading="lazy" alt="La chambre lilas : un canard jaune nage devant le bateau."><h3 class="lilas">La chambre</h3><p>Le canard déteste les vagues. Bouge l’eau doucement.</p></li>
+      <li><img src="images/grenier.webp" width="1040" height="476" loading="lazy" alt="Le grenier orange : trois caisses portent leur cote, 60, 90 et 120."><h3 class="orange">Le grenier</h3><p>Chaque caisse flotte à sa cote. Prévois la suivante.</p></li>
+      <li><img src="images/cuisine.webp" width="1040" height="476" loading="lazy" alt="La cuisine rose : une table, un évier et des placards sur la route."><h3 class="rose">La cuisine</h3><p>Passe sous la lampe, puis au-dessus de l’évier.</p></li>
+      <li><img src="images/bibliotheque.webp" width="1040" height="476" loading="lazy" alt="La bibliothèque jaune : des livres flottent autour du bateau."><h3 class="jaune">La bibliothèque</h3><p>Les livres trempés traînent. Monte vite, passe au-dessus.</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="piece" id="telecharger">
+  <div class="dedans deux">
+    <h2>Prends le jeu.</h2>
+    <div>
+      <p class="telephone" hidden>NIVEAU se joue sur ordinateur. <button type="button" id="partager">Garder le lien</button></p>
+      <ul class="versions">
+        <li data-os="windows"><a href="https://github.com/M7-kode/niveau/releases/latest/download/NIVEAU-windows.zip">Pour Windows</a><p>Archive zip, 54 Mo. Extrais-la, puis ouvre NIVEAU.exe.</p></li>
+        <li data-os="linux"><a href="https://github.com/M7-kode/niveau/releases/latest/download/NIVEAU-linux.tar.gz">Pour Linux</a><p>Archive tar.gz, 44 Mo. Extrais-la, puis ouvre NIVEAU.x86_64.</p></li>
+      </ul>
+      <p>Gratuit, sans compte, sans connexion.</p>
+      <p>Windows affiche un avertissement, car le jeu n’est pas signé. Choisis «&nbsp;Informations complémentaires&nbsp;», puis «&nbsp;Exécuter quand même&nbsp;».</p>
+      <p>Une puce Intel HD 4600 et 8 Go de mémoire suffisent.</p>
+    </div>
+  </div>
+</section>
+
+<section class="piece" id="jouer">
+  <div class="dedans deux">
+    <h2>Deux gestes suffisent.</h2>
+    <dl class="commandes">
+      <div><dt><kbd>haut</kbd> <kbd>bas</kbd></dt><dd>Monter ou baisser l’eau. La molette et le stick marchent aussi.</dd></div>
+      <div><dt><kbd>Entrée</kbd></dt><dd>Choisir. À la manette, c’est A.</dd></div>
+      <div><dt><kbd>Échap</kbd></dt><dd>Mettre en pause. À la manette, c’est Start.</dd></div>
+      <div><dt><kbd>R</kbd></dt><dd>Recommencer la pièce, si tu le tiens. À la manette, c’est Y.</dd></div>
+      <div><dt><kbd>F11</kbd></dt><dd>Passer du plein écran à la fenêtre.</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer class="mur">
+  <div class="dedans deux">
+    <p class="grand">Ton bateau a coulé ? <a href="https://github.com/M7-kode/niveau/issues/new">Raconte-moi où.</a></p>
+    <div>
+      <p>Un jeu de Malick K7, fait à Cotonou.</p>
+      <p>Au piano, Chopin, enregistré par Musopen. Meubles de Kay Lousberg, eau de rubberduck. <a href="https://github.com/M7-kode/niveau/blob/main/CREDITS.md">Tous les crédits</a></p>
+      <p><a href="https://github.com/M7-kode/niveau">Le code sur GitHub</a></p>
+    </div>
+  </div>
+</footer>
+<script src="eau.js"></script>
+</body>
+</html>

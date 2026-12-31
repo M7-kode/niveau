@@ -1,0 +1,25 @@
+{
+  "nom": "La chambre",
+  "modele": "res://modeles/chambre.glb",
+  "ajout": "res://modeles/chambre_plus.glb",
+  "musique": "chopin_nocturne_72_1",
+  "aide": "Bouge l’eau par petites pressions. Le canard déteste les vagues.",
+  "detrempe": "Le canard te retarde. Bouge l’eau plus doucement.",
+  "lampes": [{"pos": [4.75, 1.90, -2.70], "energie": 0.8, "portee": 3.0}],
+  "depart": {"x": 0.35, "eau": 1.60},
+  "arrivee_x": 9.95,
+  "canard": true,
+  "obstacles": [
+    {"nom": "le mobile",      "x": [2.58, 2.98], "z": [1.92, 4.40]},
+    {"nom": "le mobile",      "x": [3.15, 3.55], "z": [1.62, 4.40]},
+    {"nom": "le mobile",      "x": [3.72, 4.12], "z": [2.02, 4.40]},
+    {"nom": "la tête de lit", "x": [5.90, 6.20], "z": [0.00, 1.05]},
+    {"nom": "le lit",         "x": [6.20, 7.10], "z": [0.00, 0.80]},
+    {"nom": "le lampion",     "x": [7.60, 8.10], "z": [1.85, 4.40]},
+    {"nom": "le lit",         "x": [7.10, 8.88], "z": [0.00, 0.58]},
+    {"nom": "le mur", "son": "choc_mur", "x": [9.60, 9.94], "z": [0.00, 1.50]},
+    {"nom": "le mur", "son": "choc_mur", "x": [9.60, 9.94], "z": [3.30, 4.40]}
+  ],
+  "douceur": 0.5,
+  "solution": [[0.35, 0.88], [3.76, 1.20], [6.72, 1.12], [8.31, 1.72]]
+}

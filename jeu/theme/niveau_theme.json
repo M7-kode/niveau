@@ -1,0 +1,55 @@
+{
+  "_": "Système visuel de NIVEAU. Tailles en pixels pour un écran de 1600 x 900.",
+  "couleurs_seches": {
+    "rose_cuisine": "#F49FB0",
+    "jaune_lampe": "#FFD23F",
+    "lilas_chambre": "#BBA6E6",
+    "orange_grenier": "#DB6A40",
+    "papier": "#FBFCF7"
+  },
+  "couleurs_mouillees": {
+    "rose_cuisine": "#3D706D",
+    "jaune_lampe": "#40893B",
+    "lilas_chambre": "#307385",
+    "orange_grenier": "#37563B",
+    "papier": "#3F9E8D"
+  },
+  "eau": "#0B5F57",
+  "fond": "#06352F",
+  "ecume": "#BFEFE0",
+  "encre": "#0E2422",
+  "alerte": "#E8553A",
+  "polices": {
+    "titre": {
+      "fichier": "Anybody-variable.woff2",
+      "graisse": 800,
+      "largeur": 75
+    },
+    "texte": {
+      "fichier": "AtkinsonHyperlegibleNext-variable.woff2",
+      "graisse": 500
+    }
+  },
+  "tailles": {
+    "grand_titre": 80,
+    "choix_actif": 60,
+    "bouton": 44,
+    "niveau": 40,
+    "texte": 26,
+    "minimum": 20
+  },
+  "scene": {
+    "gauche": 86,
+    "droite": 1514,
+    "haut": 123,
+    "bas": 777,
+    "pixels_par_metre": 148.84
+  },
+  "durees_s": {
+    "menu_eau": 0.12,
+    "pause_choc": 0.08,
+    "eclat": 0.3,
+    "reprise": 0.4,
+    "fin_de_piece": 1.2
+  }
+}

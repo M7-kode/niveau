@@ -1,0 +1,22 @@
+NIVEAU
+Un bateau en papier traverse seul une maison inondée. Toi, tu règles l'eau.
+
+Lancer
+  Linux : ouvre NIVEAU.x86_64 (dans un terminal : ./NIVEAU.x86_64)
+  Windows : ouvre NIVEAU.exe. Le jeu n'est pas signé : si Windows
+  affiche un avertissement, choisis « Informations complémentaires »,
+  puis « Exécuter quand même ».
+
+Jouer
+  Haut / bas, molette ou stick   monter ou baisser l'eau
+  Entrée, ou A à la manette      choisir
+  Échap, ou Start                pause
+  R tenu, ou Y tenu              recommencer la pièce
+  F11                            plein écran ou fenêtre
+Le jeu est plus beau avec le son.
+
+Essais
+Le jeu note chaque essai (pièce, endroit, cause, durée) dans un fichier
+de ton ordinateur. Il n'envoie rien. Tu peux le donner à l'auteur :
+  Linux : ~/.local/share/godot/app_userdata/NIVEAU/niveau_journal.csv
+  Windows : %APPDATA%\Godot\app_userdata\NIVEAU\niveau_journal.csv

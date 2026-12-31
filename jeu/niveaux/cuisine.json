@@ -1,0 +1,20 @@
+{
+  "nom": "La cuisine",
+  "modele": "res://modeles/cuisine.glb",
+  "musique": "chopin_prelude_13",
+  "aide": "Le bateau avance tout seul. Ouvre-lui un passage.",
+  "lampes": [{"pos": [2.55, 1.68, -1.25], "energie": 0.9, "portee": 3.2}],
+  "depart": {"x": 0.35, "eau": 0.95},
+  "arrivee_x": 9.95,
+  "obstacles": [
+    {"nom": "la table", "sortie": "sors de la table", "x": [1.57, 3.53], "z": [1.06, 1.25]},
+    {"nom": "la lampe",      "x": [2.13, 2.97], "son": "choc_metal", "z": [1.80, 4.40]},
+    {"nom": "l’évier",       "x": [5.35, 7.25], "son": "choc_metal", "z": [0.00, 1.00]},
+    {"nom": "la cuisinière", "x": [7.25, 9.15], "son": "choc_metal", "z": [0.00, 1.20]},
+    {"nom": "le placard",    "x": [5.35, 7.25], "z": [2.38, 4.40]},
+    {"nom": "la hotte",      "x": [7.25, 9.15], "son": "choc_metal", "z": [2.45, 4.40]},
+    {"nom": "le mur",        "x": [9.60, 9.94], "son": "choc_mur", "z": [0.00, 1.20]},
+    {"nom": "le mur",        "x": [9.60, 9.94], "son": "choc_mur", "z": [2.90, 4.40]}
+  ],
+  "solution": [[0.35, 0.33], [4.15, 1.50]]
+}

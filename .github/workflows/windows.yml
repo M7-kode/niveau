@@ -1,0 +1,30 @@
+# Lance la version Windows publiée sur un vrai Windows et lui fait traverser les quatre pièces.
+name: Version Windows
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  traverser:
+    runs-on: windows-latest
+    timeout-minutes: 10
+    steps:
+      - name: Télécharger comme un joueur
+        shell: pwsh
+        run: |
+          Invoke-WebRequest "https://github.com/${{ github.repository }}/releases/latest/download/NIVEAU-windows.zip" -OutFile niveau.zip
+          Expand-Archive niveau.zip .
+      - name: Traverser les quatre pièces
+        shell: pwsh
+        run: |
+          $rate = 0
+          foreach ($p in "cuisine", "bibliotheque", "chambre", "grenier") {
+            $j = Start-Process NIVEAU\NIVEAU.exe -ArgumentList "--headless", "--fixed-fps", "60", "--log-file", "$pwd\$p.log", "--", "--autotest", "--piece=$p" -PassThru
+            if (-not $j.WaitForExit(90000)) { $j.Kill(); Write-Output "$p : trop long"; $rate = 1; continue }
+            $t = Get-Content "$p.log" -Raw -Encoding utf8
+            Write-Output "$p : code $($j.ExitCode)" $t
+            if ($j.ExitCode -ne 0 -or $t -notmatch "est travers") { $rate = 1 }
+          }
+          exit $rate
